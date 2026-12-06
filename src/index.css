@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  /* الألوان مؤقتة، استبدليها بالأكواد الحقيقية من Canva */
+  --color-primary: #0f766e;
+  --color-primary-dark: #0b5c56;
+  --color-primary-soft: #e6f4f2;
+  --color-surface: #ffffff;
+  --color-page: #f4fafa;
+
+  --font-sans: "Cairo", sans-serif;
+}
+
+body {
+  @apply bg-page text-slate-800 font-sans;
+}
