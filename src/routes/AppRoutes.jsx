@@ -31,6 +31,7 @@ import StudentEvaluations from "../pages/student/Evaluations";
 import StudentProfile from "../pages/student/Profile";
 import AdminClinics from "../pages/admin/AdminClinics";
 import DoctorReports from "../pages/doctor/Reports";
+import ForgotPassword from "../pages/public/ForgotPassword";
 
 const page = (title) => <Placeholder title={title} />;
 
@@ -42,6 +43,7 @@ export default function AppRoutes() {
         <Route path="/" element={<Home />} />
       </Route>
       <Route path="/login" element={<Login />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/register" element={<Register />} />
       <Route path="/book" element={<Book />} />
       <Route path="/ui-preview" element={<UiPreview />} />

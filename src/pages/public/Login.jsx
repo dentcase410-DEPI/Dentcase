@@ -67,6 +67,15 @@ export default function Login() {
           {...register("password", { required: "كلمة المرور مطلوبة" })}
         />
 
+        <div className="-mt-2 text-start">
+          <Link
+            to="/forgot-password"
+            className="text-sm font-semibold text-primary hover:underline"
+          >
+            هل نسيت كلمة المرور؟
+          </Link>
+        </div>
+
         {serverError && <p className="text-sm text-red-600">{serverError}</p>}
 
         <Button type="submit" size="lg" fullWidth loading={isSubmitting}>
